@@ -1,0 +1,6 @@
+{
+  "name": "Ripar - AI Data Monitor",
+  "description": "An AI-powered digital consumption intelligence platform that helps users monitor, optimize, and control internet usage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
