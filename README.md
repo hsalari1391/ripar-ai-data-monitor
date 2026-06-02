@@ -1,22 +1,3 @@
-<div align="center">
-
-<img width="1200" alt="Ripar Banner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png"/>
-
-# 🚀 Ripar AI Studio Application
-
-### Modern AI-Powered Application Built with Google AI Studio & Gemini
-
-[![Node.js](https://img.shields.io/badge/Node.js-18%2B-green)]()
-[![Gemini](https://img.shields.io/badge/Powered%20by-Gemini-blue)]()
-[![License](https://img.shields.io/badge/License-MIT-purple)]()
-[![Status](https://img.shields.io/badge/Status-Active-success)]()
-
-A production-ready AI Studio application powered by Google's Gemini models. This project is designed for fast deployment, modern development workflows, and seamless scalability.
-
-</div>
-
----
-
 # 📖 Overview
 
 This repository contains the complete source code required to run, develop, and deploy the application locally or in production environments.
